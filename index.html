@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HospedaSoft | Gestión Hotelera Integral</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Hospeda<span>Soft</span></div>
+            <ul class="nav-links">
+                <li><a href="#features">Módulos</a></li>
+                <li><a href="#demo">Panel de Control</a></li>
+                <li><a href="#pricing">Planes</a></li>
+            </ul>
+            <button class="btn-primary" onclick="openModal()">Solicitar Demo</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Administra tu hotel sin complicaciones.</h1>
+            <p>Controla reservas, disponibilidad, pagos y reportes en tiempo real desde una sola plataforma.</p>
+            <div class="cta-group">
+                <button class="btn-primary">Empezar Gratis</button>
+                <button class="btn-secondary">Ver Video Tutorial</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="dashboard-mockup">
+                <div class="chart-bar"></div>
+                <div class="chart-bar-small"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="grid-features">
+        <div class="feature-card">
+            <div class="icon">📅</div>
+            <h3>Reservas y Disponibilidad</h3>
+            <p>Calendario interactivo para gestionar Check-in y Check-out al instante.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🏨</div>
+            <h3>Gestión de Habitaciones</h3>
+            <p>Configura tipos de cuarto, limpieza y mantenimiento preventivo.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">💳</div>
+            <h3>Pagos y Facturación</h3>
+            <p>Pasarela de pagos integrada y reportes fiscales automáticos.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">📊</div>
+            <h3>Reportes Avanzados</h3>
+            <p>Analiza la ocupación y los ingresos con gráficos detallados.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 HospedaSoft. Potenciando la industria hotelera.</p>
+    </footer>
+
+    <div id="demoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Prueba el Sistema</h2>
+            <form id="demoForm">
+                <input type="text" placeholder="Nombre del Hotel" required>
+                <input type="email" placeholder="Correo Corporativo" required>
+                <button type="submit" class="btn-primary">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
